@@ -53,12 +53,12 @@ body.light-theme {
 }
 
 body:not(.light-theme) {
-    --background: #fff;
-    --surface: #f7f7f7;
-    --text: #222;
-    --muted: #666;
-    --accent: #333;
-    --border: #ddd;
+    --background: #121212;
+    --surface: #1e1e1e;
+    --text: #eee;
+    --muted: #aaa;
+    --accent: #ddd;
+    --border: #333;
 }
 
 /* =========================
@@ -172,13 +172,14 @@ body:not(.light-theme) {
 }
 
 .button.primary {
-    background: #222;
-    color: #fff;
-    border-color: #222;
+    background: var(--text);
+    color: var(--background);
+    border-color: var(--text);
 }
 
 .button.primary:hover {
-    background: #444;
+    background: var(--accent);
+    border-color: var(--accent);
 }
 
 .button.secondary {
